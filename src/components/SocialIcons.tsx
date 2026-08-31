@@ -78,10 +78,13 @@ const SocialIcons = () => {
       </div>
       <a
         className="resume-button"
-        href="/Sanyam_Ganotra_Resume.pdf"
+        href="https://drive.google.com/drive/folders/1vXJac1Y4Y2n38g8f6f22YH_zTBP450sq?usp=drive_link"
         onClick={(e) => {
           e.preventDefault();
-          window.open('/Sanyam_Ganotra_Resume.pdf', '_blank');
+          window.open(
+            'https://drive.google.com/drive/folders/1vXJac1Y4Y2n38g8f6f22YH_zTBP450sq?usp=drive_link',
+            '_blank'
+          );
         }}
         target="_blank"
         rel="noreferrer"
